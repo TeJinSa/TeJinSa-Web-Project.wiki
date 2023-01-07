@@ -5,6 +5,7 @@
 - main
 - dev
 - feat/login_fe(or _be)
+  - init : 초기 환경 설정
   - feat : 기능
   - fix : 버그수정
   - chore : 자잘한 코드 수정
